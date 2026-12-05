@@ -345,7 +345,7 @@ function Dashboard() {
         ))}
       </div>
            <p>
-        <Link to="/student">Try the quiz as a student →</Link>
+        <Link to="/student">Try the quiz →</Link>
       </p>
       <p>
         <Link to="/professor/password">Change your password →</Link>
